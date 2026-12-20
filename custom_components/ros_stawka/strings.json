@@ -1,0 +1,44 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "ROS — interest rate from PKO BP tables",
+        "description": "Monitors the ROD bond interest-rate tables published by PKO BP, extracts the rate from the PDF and keeps the helper up to date.",
+        "data": {
+          "issue": "Issuance identifier (e.g. ros1232)",
+          "scan_interval": "Refresh interval in seconds (300–86400)",
+          "notify_service": "Notification service (domain.service; empty = disabled)",
+          "helper_entity": "Rate helper (input_number; empty = disabled)",
+          "auto_update_helper": "Update the helper automatically from the start of the new period"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "This issuance is already configured."
+    },
+    "error": {
+      "issue_required": "The issuance identifier cannot be empty.",
+      "helper_not_found": "The helper does not exist in Home Assistant.",
+      "helper_wrong_domain": "The rate helper must be an input_number entity.",
+      "notify_invalid": "Invalid notification service name (expected the domain.service format)."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "ROS — interest rate options",
+        "data": {
+          "scan_interval": "Refresh interval in seconds (300–86400)",
+          "notify_service": "Notification service (domain.service; empty = disabled)",
+          "helper_entity": "Rate helper (input_number; empty = disabled)",
+          "auto_update_helper": "Update the helper automatically from the start of the new period"
+        }
+      }
+    },
+    "error": {
+      "helper_not_found": "The helper does not exist in Home Assistant.",
+      "helper_wrong_domain": "The rate helper must be an input_number entity.",
+      "notify_invalid": "Invalid notification service name (expected the domain.service format)."
+    }
+  }
+}

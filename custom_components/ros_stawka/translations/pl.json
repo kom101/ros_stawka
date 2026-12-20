@@ -1,0 +1,44 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "ROS — stawka odsetkowa z tabel PKO BP",
+        "description": "Monitoruje tabele odsetkowe obligacji ROD publikowane przez PKO BP, wyciąga stawkę z PDF-a i aktualizuje helper stawki.",
+        "data": {
+          "issue": "Identyfikator emisji (np. ros1232)",
+          "scan_interval": "Interwał odświeżania w sekundach (300–86400)",
+          "notify_service": "Usługa powiadamiania (domena.usługa; puste = wyłączone)",
+          "helper_entity": "Helper stawki (input_number; puste = wyłączone)",
+          "auto_update_helper": "Aktualizuj helper automatycznie od początku nowego okresu"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Ta emisja jest już skonfigurowana."
+    },
+    "error": {
+      "issue_required": "Identyfikator emisji nie może być pusty.",
+      "helper_not_found": "Helper nie istnieje w Home Assistant.",
+      "helper_wrong_domain": "Helper stawki musi być encją input_number.",
+      "notify_invalid": "Nieprawidłowa nazwa usługi powiadamiania (oczekiwano formatu domena.usługa)."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opcje — ROS stawka odsetkowa",
+        "data": {
+          "scan_interval": "Interwał odświeżania w sekundach (300–86400)",
+          "notify_service": "Usługa powiadamiania (domena.usługa; puste = wyłączone)",
+          "helper_entity": "Helper stawki (input_number; puste = wyłączone)",
+          "auto_update_helper": "Aktualizuj helper automatycznie od początku nowego okresu"
+        }
+      }
+    },
+    "error": {
+      "helper_not_found": "Helper nie istnieje w Home Assistant.",
+      "helper_wrong_domain": "Helper stawki musi być encją input_number.",
+      "notify_invalid": "Nieprawidłowa nazwa usługi powiadamiania (oczekiwano formatu domena.usługa)."
+    }
+  }
+}

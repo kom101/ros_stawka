@@ -1,0 +1,12 @@
+{
+  "domain": "ros_stawka",
+  "name": "ROS — stawka odsetkowa",
+  "codeowners": ["@lukasz"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://www.obligacjeskarbowe.pl",
+  "integration_type": "service",
+  "iot_class": "polling",
+  "requirements": ["pypdf>=6.0"],
+  "version": "1.0.0"
+}
