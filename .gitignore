@@ -5,3 +5,7 @@
 !/hacs.json
 !/README.md
 !.gitignore
+
+# Integracje prywatne (własne repozytoria na Gitei) — poza repozytorium ros_stawka
+custom_components/hoymiles/
+custom_components/piaseczno_waste/
